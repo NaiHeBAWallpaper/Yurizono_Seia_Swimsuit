@@ -68,7 +68,7 @@
 				"order": 103,
 				"text": "ui_kei_modelresolution",
 				"type": "combo",
-				"value": "8k"
+				"value": "2k"
 			},
 			"targetfps": {
 				"fraction": false,
