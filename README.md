@@ -1,3 +1,5 @@
+![Yurizono Seia (Swimsuit) wallpaper preview](assets/loading.jpg)
+
 # Yurizono Seia (Swimsuit)
 
 A Blue Archive web wallpaper for Wallpaper Engine.
